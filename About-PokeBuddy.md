@@ -1,0 +1,1 @@
+PokeBuddy is the only good looking Pokemon Go Bot out there with a number of features to go on with.
