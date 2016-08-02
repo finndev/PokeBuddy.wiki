@@ -1,5 +1,3 @@
-# FAQ #
-
 **I can't start PokeBuddy. What to do?**
 
 1. Install the latest version from [github](https://github.com/finndev/PokeBuddy/archive/master.zip).
