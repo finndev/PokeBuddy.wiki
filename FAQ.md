@@ -13,3 +13,7 @@ Either wait for up to 4 hours or simply let the program run. It should unban you
 **I can't login with my PTC Account. It's stuck on _"Logging in with method: PTC as Auth Provider"_.**
 
 Make sure your PTC Account is activated. Once registered you get a confirmation email. Click the link included to confirm and activate your PTC account.
+
+**Suddenly all Pokestops nearby disappeared.**
+
+As far as we know it's a location based problem in crowded places. To fix this problem try a different location or simply wait for Pokestops to appear again.
